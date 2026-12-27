@@ -856,6 +856,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
+name = "ontology-core"
+version = "0.1.0"
+
+[[package]]
 name = "organelle-host"
 version = "1.0.0"
 dependencies = [
@@ -872,11 +876,10 @@ dependencies = [
 name = "organelle-manifest"
 version = "1.0.0"
 dependencies = [
- "hex",
+ "ontology-core",
  "regex",
  "serde",
  "serde_json",
- "sha2 0.10.9",
 ]
 
 [[package]]
